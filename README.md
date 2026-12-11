@@ -2,6 +2,9 @@
 
 A basic calculator developed using HTML, CSS and JavaScript
 to perform arithmetic operations through a simple user interface.
+## Live Demo
+
+[Click here to use the calculator](https://sanjays2208.github.io/javascript-calculator/)
 
 ## Features
 
